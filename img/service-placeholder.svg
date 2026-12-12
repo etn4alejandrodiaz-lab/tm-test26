@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="220" viewBox="0 0 400 220" role="img" aria-label="Imagen de servicio">
+  <rect width="400" height="220" fill="#f1f5f9"/>
+  <path d="M0 165 L120 110 L220 155 L310 95 L400 145 L400 220 L0 220 Z" fill="#e2e8f0"/>
+  <rect x="145" y="65" width="110" height="65" rx="4" fill="#1e293b"/>
+  <text x="200" y="102" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">Imagen servicio</text>
+</svg>

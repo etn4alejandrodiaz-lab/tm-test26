@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" role="img" aria-label="Slide 3 - Transporte Terrestre">
+  <rect width="720" height="450" fill="#1e293b"/>
+  <rect x="130" y="150" width="300" height="130" rx="6" fill="#334155" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="440" y="185" width="110" height="95" rx="6" fill="#94a3b8"/>
+  <circle cx="205" cy="295" r="24" fill="#f8fafc"/>
+  <circle cx="370" cy="295" r="24" fill="#f8fafc"/>
+  <circle cx="505" cy="295" r="24" fill="#f8fafc"/>
+  <text x="360" y="380" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">Slide 3 — Reemplazar con imagen terrestre en img/</text>
+</svg>

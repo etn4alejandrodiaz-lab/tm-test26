@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TM Logistics | Agentes de Carga — Consultores &amp; Comercio Exterior</title>
+  <meta name="description" content="TM Logistics, agentes de carga en Santa Cruz de la Sierra, Bolivia desde 2010. Transporte marítimo, aéreo, terrestre, multimodal, seguros, aduanas y asesoría legal." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- HEADER SUPERIOR: Logo | Eslogan | Redes sociales + Buscador -->
+  <header class="site-header" id="inicio">
+    <div class="container top-bar">
+      <a href="#inicio" class="brand" aria-label="TM Logistics Inicio">
+        <img src="img/logo-tm-logistics.jpg" alt="Logo TM Logistics" class="brand-logo" />
+        <div class="brand-text">
+          <span class="brand-name">TM LOGISTICS</span>
+          <span class="brand-sub">Agentes de Carga · Desde 2010</span>
+        </div>
+      </a>
+
+      <div class="top-slogan">
+        <p>Consultores &amp; Comercio Exterior · Aliados en sus operaciones logísticas</p>
+      </div>
+
+      <div class="top-utilities">
+        <div class="social-block">
+          <span class="utility-label">Redes sociales</span>
+          <div class="social-icons">
+            <a href="#contacto" aria-label="TikTok" title="TikTok">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.76a4.85 4.85 0 0 1-1.01-.07z"/>
+              </svg>
+            </a>
+            <a href="#contacto" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M12 2.04c-5.5 0-10 4.49-10 10.02 0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/>
+              </svg>
+            </a>
+            <a href="#contacto" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <button type="button" class="btn btn-header-cta" data-modal-open="quoteModal">
+          Cotiza ahora &rarr;
+        </button>
+      </div>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mainNav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- BARRA DE NAVEGACIÓN PRINCIPAL -->
+    <nav class="main-nav" id="mainNav" aria-label="Menú principal">
+      <div class="container">
+        <ul class="nav-list">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#quienes-somos">Quiénes somos</a></li>
+          <li class="has-dropdown">
+            <button type="button" class="dropdown-trigger" aria-expanded="false">
+              Servicios <span class="caret">▼</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#servicios" data-service-filter="maritima">Carga Marítima</a></li>
+              <li><a href="#servicios" data-service-filter="aerea">Carga Aérea</a></li>
+              <li><a href="#servicios" data-service-filter="terrestre">Carga Terrestre</a></li>
+              <li><a href="#servicios" data-service-filter="aduanal">Trámites y Legal</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <button type="button" class="dropdown-trigger" aria-expanded="false">
+              Noticias <span class="caret">▼</span>
+            </button>
+            <ul class="dropdown-menu">
+              <li><a href="#quienes-somos" data-modal-open="noticiasModal">Comercio Exterior</a></li>
+              <li><a href="#quienes-somos" data-modal-open="noticiasModal">Rutas Asia y América</a></li>
+              <li><a href="#quienes-somos" data-modal-open="noticiasModal">Normativa y Aranceles</a></li>
+            </ul>
+          </li>
+          <li><a href="#cotizador" data-modal-open="quoteModal">Cotizador</a></li>
+          <li><a href="#incoterms" data-modal-open="incotermsModal">Incoterms</a></li>
+          <li><a href="#tracking" data-modal-open="trackingModal">Tracking</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- BLOQUE PRINCIPAL: HERO A ANCHO COMPLETO DE NAVEGADOR -->
+    <section class="hero-section" id="cotizador">
+      <div class="hero-carousel" aria-roledescription="carousel" aria-label="Galería principal de operaciones">
+        <div class="carousel-track" id="heroTrack">
+          <!-- Slide 1 -->
+          <article class="carousel-slide is-active">
+            <img src="img/slide-1.svg" alt="Representaciones marítimas y aéreas internacionales" class="slide-bg" />
+            <div class="slide-overlay" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <span class="slide-tag">Representaciones Marítimas y Aéreas</span>
+              <h1>Su agente de carga desde China, Asia y América hasta Bolivia.</h1>
+              <p class="slide-subtitle">
+                Coordinamos operaciones logísticas y de distribución en grandes volúmenes o pequeñas partidas, con transparencia en tránsito y aranceles desde 2010.
+              </p>
+              <button type="button" class="btn btn-hero" data-modal-open="quoteModal">
+                Solicitar cotización técnica &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Slide 2 -->
+          <article class="carousel-slide">
+            <img src="img/slide-3.svg" alt="Transporte terrestre en el Cono Sur" class="slide-bg" />
+            <div class="slide-overlay" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <span class="slide-tag">Representantes Terrestres</span>
+              <h2>Cobertura terrestre en Argentina, Brasil, Perú, Chile, Uruguay y Paraguay.</h2>
+              <p class="slide-subtitle">
+                Furgones, camiones abiertos, lowboy, cama bajas, cisternas y cargas compartidas o consolidadas con entregas punto a punto.
+              </p>
+              <button type="button" class="btn btn-hero" data-modal-open="quoteModal">
+                Solicitar cotización técnica &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Slide 3 -->
+          <article class="carousel-slide">
+            <img src="img/slide-4.svg" alt="Seguros internacionales y asesoramiento legal" class="slide-bg" />
+            <div class="slide-overlay" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <span class="slide-tag">Seguros, Aduanas y Respaldo Legal</span>
+              <h2>Protección integral de carga y asesoramiento en comercio exterior.</h2>
+              <p class="slide-subtitle">
+                Garantías de las mayores compañías de seguros y reaseguros del mundo, trámites aduanales y consorcio de abogados.
+              </p>
+              <button type="button" class="btn btn-hero" data-modal-open="quoteModal">
+                Solicitar cotización técnica &rarr;
+              </button>
+            </div>
+          </article>
+
+          <!-- Slide 4 -->
+          <article class="carousel-slide">
+            <img src="img/slide-2.svg" alt="Exportación de menaje doméstico y mudanzas internacionales" class="slide-bg" />
+            <div class="slide-overlay" aria-hidden="true"></div>
+            <div class="container slide-content">
+              <span class="slide-tag">Menaje Doméstico y Mudanzas</span>
+              <h2>Exportaciones puerta a puerta a Alemania, Europa, EE. UU. y Canadá.</h2>
+              <p class="slide-subtitle">
+                Servicio integral de mudanzas familiares, traslado de empresas, asistencia migratoria y documentación completa.
+              </p>
+              <button type="button" class="btn btn-hero" data-modal-open="quoteModal">
+                Solicitar cotización técnica &rarr;
+              </button>
+            </div>
+          </article>
+        </div>
+
+        <button type="button" class="carousel-arrow carousel-prev" id="heroPrev" aria-label="Imagen anterior">&#10094;</button>
+        <button type="button" class="carousel-arrow carousel-next" id="heroNext" aria-label="Imagen siguiente">&#10095;</button>
+
+        <div class="carousel-dots" id="heroDots" role="tablist" aria-label="Seleccionar diapositiva">
+          <button type="button" class="dot is-active" data-slide="0" aria-label="Diapositiva 1"></button>
+          <button type="button" class="dot" data-slide="1" aria-label="Diapositiva 2"></button>
+          <button type="button" class="dot" data-slide="2" aria-label="Diapositiva 3"></button>
+          <button type="button" class="dot" data-slide="3" aria-label="Diapositiva 4"></button>
+        </div>
+      </div>
+
+      <!-- Franja de indicadores clave debajo del hero -->
+      <div class="hero-metrics-bar">
+        <div class="container metrics-grid">
+          <div class="metric-item">
+            <strong>2010+</strong>
+            <span>Constituida en Santa Cruz de la Sierra</span>
+          </div>
+          <div class="metric-item">
+            <strong>4 Modalidades</strong>
+            <span>Marítima, Aérea, Terrestre y Multimodal</span>
+          </div>
+          <div class="metric-item">
+            <strong>100% Integral</strong>
+            <span>Seguros globales, aduanas y asesoría legal</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: NUESTROS SERVICIOS (Grid 4x2 con flechas laterales + Quiénes Somos) -->
+    <section class="services-section" id="servicios">
+      <div class="container">
+        <div class="section-heading">
+          <h2>NUESTROS SERVICIOS</h2>
+          <span class="heading-rule" aria-hidden="true"></span>
+        </div>
+
+        <div class="services-carousel-wrapper">
+          <button type="button" class="services-arrow services-prev" id="servicesPrev" aria-label="Servicios anteriores">&#10094;</button>
+
+          <div class="services-grid" id="servicesGrid">
+            <!-- Página 1: 8 tarjetas principales -->
+            <article class="service-card" data-page="0" data-category="maritima">
+              <div class="service-thumb">
+                <img src="img/11.jpeg" alt="Transporte Internacional de Carga Marítima" />
+              </div>
+              <div class="service-body">
+                <h3>Carga Marítima</h3>
+                <p class="service-subtitle">Transporte internacional FCL / LCL</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Asia, EE. UU. y tránsito Bolivia</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="aerea">
+              <div class="service-thumb">
+                <img src="img/12.jpeg" alt="Transporte Internacional de Carga Aérea" />
+              </div>
+              <div class="service-body">
+                <h3>Carga Aérea</h3>
+                <p class="service-subtitle">Embarques internacionales ágiles</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>China, Hong Kong, Taiwán y Corea</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="terrestre">
+              <div class="service-thumb">
+                <img src="img/13.jpeg" alt="Transporte Nacional e Internacional Terrestre" />
+              </div>
+              <div class="service-body">
+                <h3>Carga Terrestre</h3>
+                <p class="service-subtitle">Nacional e internacional</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Cono Sur y rutas punto a punto</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="seguros">
+              <div class="service-thumb">
+                <img src="img/14.jpeg" alt="Toma de Seguro de Mercadería" />
+              </div>
+              <div class="service-body">
+                <h3>Seguros de Mercadería</h3>
+                <p class="service-subtitle">Planes según su necesidad</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Reaseguros líderes mundiales</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="aduanal">
+              <div class="service-thumb">
+                <img src="img/15.jpeg" alt="Trámites de Exportación e Importación" />
+              </div>
+              <div class="service-body">
+                <h3>Exportación e Importación</h3>
+                <p class="service-subtitle">Trámites y aranceles vigentes</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Transparencia y asesoría técnica</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="gruas">
+              <div class="service-thumb">
+                <img src="img/16.png" alt="Servicio de Grúas Certificadas" />
+              </div>
+              <div class="service-body">
+                <h3>Grúas Certificadas</h3>
+                <p class="service-subtitle">Maniobra e izaje especializado</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Seguridad e integridad física</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="mudanzas">
+              <div class="service-thumb">
+                <img src="img/17.jpg" alt="Menaje Doméstico y Mudanzas" />
+              </div>
+              <div class="service-body">
+                <h3>Menaje y Mudanzas</h3>
+                <p class="service-subtitle">Familiares y traslado de empresas</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Alemania, Europa, EE. UU. y Canadá</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card" data-page="0" data-category="aduanal">
+              <div class="service-thumb">
+                <img src="img/18.jpeg" alt="Asesoramiento Legal, Migración y Repatriados" />
+              </div>
+              <div class="service-body">
+                <h3>Asesoría Legal y Migratoria</h3>
+                <p class="service-subtitle">Consorcio de abogados</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Migrantes, repatriados y empresas</span>
+                </div>
+              </div>
+            </article>
+
+            <!-- Página 2: Servicios complementarios y flota (al usar < >) -->
+            <article class="service-card is-hidden" data-page="1" data-category="multimodal">
+              <div class="service-thumb">
+                <img src="img/service-placeholder.svg" alt="Operaciones Bi-modales y Multimodales" />
+              </div>
+              <div class="service-body">
+                <h3>Cargas Multimodales</h3>
+                <p class="service-subtitle">Combinaciones bi-modales</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Integración marítima, aérea y tierra</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card is-hidden" data-page="1" data-category="terrestre">
+              <div class="service-thumb">
+                <img src="img/service-placeholder.svg" alt="Flota Especializada Terrestre" />
+              </div>
+              <div class="service-body">
+                <h3>Equipos Especializados</h3>
+                <p class="service-subtitle">Lowboy, cama bajas y cisternas</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Furgones y camiones abiertos</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card is-hidden" data-page="1" data-category="consolidacion">
+              <div class="service-thumb">
+                <img src="img/service-placeholder.svg" alt="Centros de Consolidación Programada" />
+              </div>
+              <div class="service-body">
+                <h3>Consolidación Programada</h3>
+                <p class="service-subtitle">Desde 1 pallet o camión completo</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Reducción de costos de transporte</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="service-card is-hidden" data-page="1" data-category="mudanzas">
+              <div class="service-thumb">
+                <img src="img/service-placeholder.svg" alt="Exportación Puerta a Puerta Europa" />
+              </div>
+              <div class="service-body">
+                <h3>Exportación Puerta a Puerta</h3>
+                <p class="service-subtitle">Europa (FOB), EE. UU. y Canadá</p>
+                <div class="service-meta">
+                  <span class="meta-icon" aria-hidden="true">■</span>
+                  <span>Documentación completa incluida</span>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <button type="button" class="services-arrow services-next" id="servicesNext" aria-label="Siguientes servicios">&#10095;</button>
+        </div>
+
+        <!-- Texto descriptivo inferior (Quiénes somos y cobertura) -->
+        <div class="platform-description" id="quienes-somos">
+          <h3>TM LOGISTICS – Agentes de Carga · Compromiso y Cobertura Internacional</h3>
+          <p>
+            Legalmente constituida desde el año <strong>2010</strong> en <strong>Santa Cruz de la Sierra, Bolivia</strong>, TM Logistics actúa como un aliado estratégico para coordinar operaciones logísticas y de distribución en grandes volúmenes o pequeñas partidas. Nuestra misión es cumplir rigurosamente los plazos acordados, brindar transparencia sobre el tránsito y aranceles vigentes, y preservar la integridad física de cada mercancía mediante centros de consolidación programada y entregas punto a punto.
+          </p>
+          <div class="coverage-badges">
+            <span><strong>Marítimo &amp; Aéreo:</strong> China (Shanghái, Ningbo, Shenzhen, Qingdao, Xiamen, Guangzhou, Xingang, Fuzhou, Foshan, Dalian), Hong Kong, Taiwán, Corea, Asia, EE. UU. y tránsito Bolivia</span>
+            <span><strong>Terrestre:</strong> Argentina, Brasil, Perú, Chile, Uruguay y Paraguay</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER: Logo + Descripción | Mapa Interactivo | Contáctenos + Pie legal -->
+  <footer class="site-footer" id="contacto">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Columna izquierda: Logo y descripción breve -->
+        <div class="footer-brand">
+          <img src="img/logo-tm-logistics.jpg" alt="Logo TM Logistics" class="footer-logo" />
+          <p class="footer-desc">
+            <strong>TM LOGISTICS – Agentes de Carga</strong>. Empresa Forwarder constituida en 2010 en Santa Cruz de la Sierra. Especialistas en comercio exterior, consolidación internacional, seguros, mudanzas y asesoría legal integral.
+          </p>
+        </div>
+
+        <!-- Columna central: Mapa interactivo -->
+<div class="footer-map">
+  <h3>MAPA</h3>
+  <div class="map-widget" id="interactiveMap" role="region" aria-label="Mapa interactivo de ubicación en Santa Cruz de la Sierra">
+    <div class="map-grid-bg" aria-hidden="true"></div>
+
+    <!-- Foto clicable que redirige a Google Maps -->
+    <a href="https://maps.google.com/?q=Calle+Bartos+2480+Santa+Cruz+de+la+Sierra+Bolivia"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="map-photo-pin"
+       id="mapPinBtn"
+       aria-label="Ver dirección de TM Logistics en Google Maps">
+      <img src="img/mapa.jpg" alt="Ubicación de TM Logistics en Santa Cruz">
+    </a>
+
+    <div class="map-tooltip is-visible" id="mapTooltip">
+      <strong>Calle Bartos N° 2480 — Santa Cruz, Bolivia</strong>
+      <a href="https://maps.google.com/?q=Calle+Bartos+2480+Santa+Cruz+de+la+Sierra+Bolivia"
+         target="_blank" rel="noopener noreferrer" class="map-link">
+        Abrir ubicación en Google Maps &#8599;
+      </a>
+    </div>
+  </div>
+</div>
+
+        <!-- Columna derecha: Contáctenos -->
+        <div class="footer-contact">
+          <h3>CONTÁCTENOS</h3>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 21s-6-5.33-6-10a6 6 0 1 1 12 0c0 4.67-6 10-6 10z"/>
+                  <circle cx="12" cy="11" r="2.2"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Dirección</strong>
+                <span>Calle Bartos N° 2480, Santa Cruz, Bolivia</span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.58 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Teléfono</strong>
+                <span><a href="tel:+59133480108">(+591) 3-3480108</a></span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="9"/>
+                  <line x1="3" y1="12" x2="21" y2="12"/>
+                  <path d="M12 3a14.5 14.5 0 0 1 0 18 14.5 14.5 0 0 1 0-18z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Sitio web</strong>
+                <span><a href="https://www.tmlogistics.com.bo" target="_blank" rel="noopener noreferrer">www.tmlogistics.com.bo</a></span>
+              </div>
+            </li>
+            <li>
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="5" width="18" height="14" rx="2"/>
+                  <polyline points="3 7 12 13 21 7"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Correo electrónico</strong>
+                <span><a href="mailto:info@tmlogistics.com.bo">info@tmlogistics.com.bo</a></span>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Pie legal -->
+      <div class="footer-legal">
+        <p>&copy; <span id="currentYear"></span> TM LOGISTICS – Agentes de Carga | Consultores &amp; Comercio Exterior · Santa Cruz de la Sierra, Bolivia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL PANTALLA COMPLETA: COTIZADOR TÉCNICO -->
+  <div class="modal-backdrop modal-fullscreen" id="quoteModal" hidden>
+    <div class="modal-quote-card" role="dialog" aria-modal="true" aria-labelledby="quoteModalTitle">
+      <button type="button" class="modal-close" data-modal-close aria-label="Cerrar cotizador">&times;</button>
+
+      <div class="quote-modal-layout">
+        <!-- Columna izquierda: Contacto directo -->
+        <aside class="quote-modal-aside">
+          <img src="img/logo-tm-logistics.jpg" alt="TM Logistics" class="quote-modal-logo" />
+          <span class="aside-eyebrow">Contacto Directo</span>
+          <p class="aside-intro">Comuníquese directamente con nuestro equipo comercial y operativo en Santa Cruz.</p>
+
+          <div class="aside-details">
+            <div>
+              <strong>Teléfono</strong>
+              <span>(+591) 3-3480108</span>
+            </div>
+            <div>
+              <strong>Correo electrónico</strong>
+              <span>info@tmlogistics.com.bo</span>
+            </div>
+            <div>
+              <strong>Dirección</strong>
+              <span>Calle Bartos N° 2480, Santa Cruz, Bolivia</span>
+            </div>
+            <div>
+              <strong>Sitio web</strong>
+              <span>www.tmlogistics.com.bo</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Columna derecha: Formulario técnico -->
+        <div class="quote-modal-main">
+          <h2 id="quoteModalTitle">Solicite su cotización técnica</h2>
+          <p class="quote-modal-sub">Grandes volúmenes o pequeñas partidas · Atención integral desde origen hasta destino</p>
+
+          <form id="quoteForm" class="quote-form-grid" novalidate>
+            <div class="form-group">
+              <label for="servicio">Modalidad o servicio requerido *</label>
+              <select id="servicio" name="servicio" required>
+                <option value="">Seleccione una opción</option>
+                <option value="Carga Marítima">Carga Marítima (FCL / LCL)</option>
+                <option value="Carga Aérea">Carga Aérea Internacional</option>
+                <option value="Carga Terrestre">Carga Terrestre (Cono Sur / Nacional)</option>
+                <option value="Multimodal">Combinación Bi-modal / Multimodal</option>
+                <option value="Menaje y Mudanzas">Menaje Doméstico / Mudanza Internacional</option>
+                <option value="Seguros y Aduanas">Seguros / Trámites Aduanales y Legales</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="campo1">Nombre completo *</label>
+              <input type="text" id="campo1" name="campo1" required placeholder="Su nombre completo" />
+            </div>
+
+            <div class="form-group">
+              <label for="campo3">Teléfono / WhatsApp *</label>
+              <input type="text" id="campo3" name="campo3" required placeholder="(+591) 7000-0000" />
+            </div>
+
+            <div class="form-group">
+              <label for="origen">País / Ciudad de origen *</label>
+              <input type="text" id="origen" name="origen" required placeholder="Ej. Guangzhou / Shanghái / Miami" />
+            </div>
+
+            <div class="form-group">
+              <label for="campo2">Correo electrónico *</label>
+              <input type="email" id="campo2" name="campo2" required placeholder="nombre@empresa.com" />
+            </div>
+
+            <div class="form-group">
+              <label for="destino">Ciudad / País de destino *</label>
+              <input type="text" id="destino" name="destino" required placeholder="Ej. Santa Cruz, Bolivia / Europa" />
+            </div>
+
+            <div class="form-group">
+              <label for="empresa">Empresa</label>
+              <input type="text" id="empresa" name="empresa" placeholder="Nombre de su empresa (opcional)" />
+            </div>
+
+            <div class="form-group">
+              <label for="operacion">Tipo de operación *</label>
+              <select id="operacion" name="operacion" required>
+                <option value="">Seleccione una opción</option>
+                <option value="Importación">Importación</option>
+                <option value="Exportación">Exportación</option>
+                <option value="Tránsito a Bolivia">Tránsito a Bolivia</option>
+                <option value="Consolidación">Carga consolidada / Punto a punto</option>
+              </select>
+            </div>
+
+            <div class="form-group form-group-full">
+              <label for="mensaje">Detalles de la carga *</label>
+              <textarea id="mensaje" name="mensaje" rows="4" required placeholder="Indique tipo de mercancía, peso o volumen estimado, si requiere seguro, grúas o asesoría aduanal/legal..."></textarea>
+            </div>
+
+            <div class="form-group form-group-full">
+              <button type="submit" class="btn btn-primary btn-full btn-lg">Enviar consulta técnica &rarr;</button>
+              <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modales ligeros para Incoterms, Tracking y Noticias -->
+  <div class="modal-backdrop" id="trackingModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="trackingTitle">
+      <button type="button" class="modal-close" data-modal-close aria-label="Cerrar">&times;</button>
+      <h3 id="trackingTitle">Tracking de Embarque</h3>
+      <p>Ingrese su número de BL, AWB o referencia de TM Logistics para consultar el estado de su carga.</p>
+      <form id="trackingForm" class="modal-form">
+        <input type="text" id="trackingCode" placeholder="Ej. TM-2026-00481" required />
+        <button type="submit" class="btn btn-primary">Consultar</button>
+      </form>
+      <p class="modal-result" id="trackingResult"></p>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="incotermsModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="incotermsTitle">
+      <button type="button" class="modal-close" data-modal-close aria-label="Cerrar">&times;</button>
+      <h3 id="incotermsTitle">Referencia Rápida Incoterms</h3>
+      <ul class="modal-list">
+        <li><strong>EXW (Ex Works):</strong> El comprador asume costos y riesgos desde el almacén de origen.</li>
+        <li><strong>FOB (Free On Board):</strong> Entrega a bordo del buque en puerto de embarque (utilizado en exportaciones a Europa y mercados globales).</li>
+        <li><strong>CIF (Cost, Insurance &amp; Freight):</strong> Incluye costo, seguro internacional y flete hasta puerto de destino.</li>
+        <li><strong>DDP (Delivered Duty Paid):</strong> Entrega puerta a puerta con documentación e impuestos cubiertos.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="noticiasModal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="noticiasTitle">
+      <button type="button" class="modal-close" data-modal-close aria-label="Cerrar">&times;</button>
+      <h3 id="noticiasTitle">Boletín TM Logistics</h3>
+      <ul class="modal-list">
+        <li><strong>Consolidación Asia – Bolivia:</strong> Salidas programadas desde Shanghái, Ningbo, Shenzhen, Hong Kong, Taiwán y Corea.</li>
+        <li><strong>Exportación de Menaje:</strong> Cobertura puerta a puerta hacia Alemania, Europa, EE. UU. y Canadá con gestión documental completa.</li>
+        <li><strong>Asesoría Arancelaria:</strong> Transparencia en costos, tránsito y respaldo legal permanente.</li>
+      </ul>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

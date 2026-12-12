@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" role="img" aria-label="Slide 2 - Carga Aérea">
+  <rect width="720" height="450" fill="#111827"/>
+  <path d="M120 245 L330 205 L530 135 L580 155 L420 235 L550 260 L515 285 L350 255 L210 295 Z" fill="#cbd5e1" opacity="0.9"/>
+  <text x="360" y="380" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" fill="#cbd5e1">Slide 2 — Reemplazar con imagen aérea en img/</text>
+</svg>

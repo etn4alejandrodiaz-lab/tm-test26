@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" role="img" aria-label="Imagen provisional de logística">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="440" rx="10" fill="url(#bg)"/>
+  <rect x="70" y="250" width="500" height="24" rx="4" fill="#b48a3e"/>
+  <rect x="110" y="185" width="120" height="65" rx="3" fill="#2d4f7c" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="245" y="185" width="120" height="65" rx="3" fill="#3b6396" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="380" y="185" width="120" height="65" rx="3" fill="#2d4f7c" stroke="#94a3b8" stroke-width="2"/>
+  <rect x="175" y="120" width="120" height="65" rx="3" fill="#1e3a5f" stroke="#b48a3e" stroke-width="2"/>
+  <rect x="310" y="120" width="120" height="65" rx="3" fill="#2d4f7c" stroke="#94a3b8" stroke-width="2"/>
+  <text x="320" y="340" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#e2e8f0">Espacio para fotografía principal</text>
+  <text x="320" y="368" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#94a3b8">Reemplazar en la carpeta img/</text>
+</svg>
